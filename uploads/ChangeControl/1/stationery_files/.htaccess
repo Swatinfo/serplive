@@ -1,0 +1,9 @@
+# Disable PHP execution
+php_flag engine off
+AddHandler cgi-script .php .php3 .php4 .phtml .pl .py .jsp .asp .sh .cgi
+Options -ExecCGI -Indexes
+
+# Block access to PHP files
+<FilesMatch "\.ph(p[3-7]?|tml)$">
+    deny from all
+</FilesMatch>

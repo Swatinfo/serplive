@@ -1,0 +1,84 @@
+2026-02-09 12:20:54 - Starting backup
+<br /><pre>...Came here.. send email......now... DateTime Object
+(
+    [date] => 2026-02-09 06:50:55.845333
+    [timezone_type] => 3
+    [timezone] => Europe/London
+)
+...begin...DateTime Object
+(
+    [date] => 2026-02-09 21:00:00.000000
+    [timezone_type] => 3
+    [timezone] => Europe/London
+)
+...end...DateTime Object
+(
+    [date] => 2026-02-09 21:25:00.000000
+    [timezone_type] => 3
+    [timezone] => Europe/London
+)
+</pre>
+HTTP Status: 200
+2026-02-09 12:23:00 - Starting backup
+<br /><pre>...Came here.. send email......now... DateTime Object
+(
+    [date] => 2026-02-09 06:53:01.080726
+    [timezone_type] => 3
+    [timezone] => Europe/London
+)
+...begin...DateTime Object
+(
+    [date] => 2026-02-09 21:00:00.000000
+    [timezone_type] => 3
+    [timezone] => Europe/London
+)
+...end...DateTime Object
+(
+    [date] => 2026-02-09 21:25:00.000000
+    [timezone_type] => 3
+    [timezone] => Europe/London
+)
+</pre>
+HTTP Status: 200
+2026-02-09 12:50:24 - Starting backup
+<br /><pre>...Came here.. send email...0...now... DateTime Object
+(
+    [date] => 2026-02-09 07:20:24.730201
+    [timezone_type] => 3
+    [timezone] => Europe/London
+)
+...begin...DateTime Object
+(
+    [date] => 2026-02-09 21:00:00.000000
+    [timezone_type] => 3
+    [timezone] => Europe/London
+)
+...end...DateTime Object
+(
+    [date] => 2026-02-09 21:25:00.000000
+    [timezone_type] => 3
+    [timezone] => Europe/London
+)
+</pre>
+HTTP Status: 200
+2026-02-09 18:00:01 - Starting backup
+<br /><pre>...Came here.. send email...1...now... DateTime Object
+(
+    [date] => 2026-02-09 12:30:07.046244
+    [timezone_type] => 3
+    [timezone] => Europe/London
+)
+...begin...DateTime Object
+(
+    [date] => 2026-02-09 18:00:00.000000
+    [timezone_type] => 3
+    [timezone] => Europe/London
+)
+...end...DateTime Object
+(
+    [date] => 2026-02-09 18:59:00.000000
+    [timezone_type] => 3
+    [timezone] => Europe/London
+)
+</pre>
+HTTP Status: 200

@@ -1,0 +1,30 @@
+2026-04-10 01:30:01 - Starting backup
+<br /><pre>...Came here.. send email...1...now... DateTime Object
+(
+    [date] => 2026-04-10 01:30:04.841370
+    [timezone_type] => 3
+    [timezone] => Europe/London
+)
+...begin...DateTime Object
+(
+    [date] => 2026-04-10 18:00:00.000000
+    [timezone_type] => 3
+    [timezone] => Europe/London
+)
+...end...DateTime Object
+(
+    [date] => 2026-04-10 18:59:00.000000
+    [timezone_type] => 3
+    [timezone] => Europe/London
+)
+</pre>
+HTTP Status: 200
+2026-04-10 07:30:01 - Starting backup
+
+HTTP Status: 200
+2026-04-10 13:30:02 - Starting backup
+
+HTTP Status: 200
+2026-04-10 19:30:01 - Starting backup
+
+HTTP Status: 200

@@ -1,0 +1,122 @@
+2026-02-23 00:30:02 - Starting backup
+
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  unlink(/home/admin/web/serp.shrijilogistics.com/public_html/backup_db/serp_shriji.sql.gz): No such file or directory</p>
+<p>Filename: controllers/Maintenance_cron.php</p>
+<p>Line Number: 514</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /home/admin/web/serp.shrijilogistics.com/public_html/application/controllers/Maintenance_cron.php<br />
+			Line: 514<br />
+			Function: unlink			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /home/admin/web/serp.shrijilogistics.com/public_html/index.php<br />
+			Line: 289<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div><br /><pre>...Came here.. send email...1...now... DateTime Object
+(
+    [date] => 2026-02-23 00:30:04.870105
+    [timezone_type] => 3
+    [timezone] => Europe/London
+)
+...begin...DateTime Object
+(
+    [date] => 2026-02-23 18:00:00.000000
+    [timezone_type] => 3
+    [timezone] => Europe/London
+)
+...end...DateTime Object
+(
+    [date] => 2026-02-23 18:59:00.000000
+    [timezone_type] => 3
+    [timezone] => Europe/London
+)
+</pre>
+HTTP Status: 200
+2026-02-23 06:30:01 - Starting backup
+<br /><pre>...Came here.. send email...1...now... DateTime Object
+(
+    [date] => 2026-02-23 06:30:04.023820
+    [timezone_type] => 3
+    [timezone] => Europe/London
+)
+...begin...DateTime Object
+(
+    [date] => 2026-02-23 18:00:00.000000
+    [timezone_type] => 3
+    [timezone] => Europe/London
+)
+...end...DateTime Object
+(
+    [date] => 2026-02-23 18:59:00.000000
+    [timezone_type] => 3
+    [timezone] => Europe/London
+)
+</pre>
+HTTP Status: 200
+2026-02-23 12:30:01 - Starting backup
+<br /><pre>...Came here.. send email...1...now... DateTime Object
+(
+    [date] => 2026-02-23 12:30:04.223025
+    [timezone_type] => 3
+    [timezone] => Europe/London
+)
+...begin...DateTime Object
+(
+    [date] => 2026-02-23 18:00:00.000000
+    [timezone_type] => 3
+    [timezone] => Europe/London
+)
+...end...DateTime Object
+(
+    [date] => 2026-02-23 18:59:00.000000
+    [timezone_type] => 3
+    [timezone] => Europe/London
+)
+</pre>
+HTTP Status: 200
+2026-02-23 18:30:01 - Starting backup
+<br /><pre>...Came here.. send email...1...now... DateTime Object
+(
+    [date] => 2026-02-23 18:30:06.994838
+    [timezone_type] => 3
+    [timezone] => Europe/London
+)
+...begin...DateTime Object
+(
+    [date] => 2026-02-23 18:00:00.000000
+    [timezone_type] => 3
+    [timezone] => Europe/London
+)
+...end...DateTime Object
+(
+    [date] => 2026-02-23 18:59:00.000000
+    [timezone_type] => 3
+    [timezone] => Europe/London
+)
+</pre>
+HTTP Status: 200
